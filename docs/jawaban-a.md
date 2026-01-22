@@ -1,10 +1,16 @@
 ## Jawaban Soal A
+## Dzaki Ahmad Al Hussainy
+## 13524084
 
 ## Soal 1
+## Dzaki Ahmad Al Hussainy
+## 13524084
 
 Okay [folmulir](https://docs.google.com/forms/d/e/1FAIpQLSfnvEbRoC4tvN3pHSM29Mf9YstqeimjyhvmZaBwLqJOXl8FCw/viewform) aku sudah kerjakan
 
 ## Soal 2
+## Dzaki Ahmad Al Hussainy
+## 13524084
 
 Perlu diketahui dulu ada perbedaan antara Git dengan GitHub, Git itu adalah perangkat lunak untuk fungsi utama Version Control
 System yang berlangsung secara lokal sedangkan GitHub adalah platfrom berbasis web yang digunakan untuk menyimpan repositori secara online [materi git][sumber8]
@@ -41,6 +47,8 @@ System yang berlangsung secara lokal sedangkan GitHub adalah platfrom berbasis w
 ![gambar4](../lampiran/SShGit.png)
 
 ## Soal 3
+## Dzaki Ahmad Al Hussainy
+## 13524084
 
 ### 3a.
 
@@ -67,7 +75,8 @@ Berikut adalah bukti instalasi GQC
 bisa dibuka [di Link ini pengerjaanya](../lampiran/SoalA3c.plan)
 
 ## Soal 4
-
+## Dzaki Ahmad Al Hussainy
+## 13524084
 Untuk soal 4 ini karena saya pengguna MacOs dan jujur mengkonfigurasi dual boot dan virtual machine di laptop 8Gb ram ini dan saya malas, Hehehehe saya sudah menginstall ubuntu pada laptop lama saya dan di laptop ini digunakan untuk development yang mengunakan arsitektur x64 dan OS linux. [sumber6][sumber6]
 
 ![installUbuntu](../lampiran/InstallLinux.JPG)
@@ -80,8 +89,12 @@ Untuk soal 4 ini karena saya pengguna MacOs dan jujur mengkonfigurasi dual boot 
 ![intallbuildEssential](../lampiran/buildEssential.png)
 ![intalluvi](../lampiran/uvicorn.png)
 
-## Soal 5
+### 4b 
+untuk soal 4b ini saya mengalami kesulitan dalam mendownload pada linux ubuntu saya, idk why
 
+## Soal 5
+## Dzaki Ahmad Al Hussainy
+## 13524084
 ### 5a.
 
 Dalam menjawab ini saya mengunakan sumber dari buku Austin,Reg. _UNMANNED AIRCRAFT SYSTEMS UAVS DESIGN, DEVELOPMENT AND DEPLOYMENT_. UK. Wiley [sumber5][sumber5]
@@ -241,6 +254,8 @@ Dalam pembuatan UAV misalnya dalam pembentukan dtone memperlukan beberapa kompon
 ![diagramRelasi](../lampiran/DiagramBalok.png)
 
 ## Soal 6
+## Dzaki Ahmad Al Hussainy
+## 13524084
 
 6a. **A** * adalah algoritma pencarian berbasis *best-first search* yang menggabungkan fitur algoritma Dijkstra dengan heuristik untuk menemukan jalur terpendek dari satu titik sumber ke satu titik tujuan pada graf berbobot. [sumber9][sumber9<wbr>]
 
